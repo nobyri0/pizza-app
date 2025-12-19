@@ -1,0 +1,58 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "71042b6e36a8a825988c2e1f5cfea5a5",
+    "packages": [
+        {
+            "name": "yourname/pizza-library",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/nobyri0/pizza-library.git",
+                "reference": "8007427d95f45f8432725231719b10713b2f68f4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/nobyri0/pizza-library/zipball/8007427d95f45f8432725231719b10713b2f68f4",
+                "reference": "8007427d95f45f8432725231719b10713b2f68f4",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.0"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^1.10",
+                "squizlabs/php_codesniffer": "^3.7"
+            },
+            "default-branch": true,
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "PizzaLibrary\\": "src/"
+                }
+            },
+            "description": "Pizza Store Library",
+            "support": {
+                "source": "https://github.com/nobyri0/pizza-library/tree/main",
+                "issues": "https://github.com/nobyri0/pizza-library/issues"
+            },
+            "time": "2025-12-19T09:05:32+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "yourname/pizza-library": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.0"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

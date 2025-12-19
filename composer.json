@@ -1,0 +1,20 @@
+{
+    "name": "yourname/pizza-app",
+    "description": "Pizza Application using Pizza Library",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "yourname/pizza-library": "dev-main"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/nobyri0/pizza-library.git"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PizzaApp\\": "src/"
+        }
+    }
+}
